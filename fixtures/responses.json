@@ -1,0 +1,5 @@
+{
+  "input_tokens": 10000,
+  "input_tokens_details": { "cached_tokens": 8000 },
+  "output_tokens": 500
+}

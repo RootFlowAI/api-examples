@@ -1,0 +1,5 @@
+{
+  "prompt_tokens": 10000,
+  "prompt_tokens_details": { "cached_tokens": 8000 },
+  "completion_tokens": 500
+}
